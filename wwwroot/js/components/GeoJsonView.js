@@ -213,7 +213,9 @@ export class GeoJsonView {
         const [x0, y0, x1, y1] = f.bbox;
         if (wx < x0 - tol || wx > x1 + tol || wy < y0 - tol || wy > y1 + tol) continue;
         const path = this.#path(f);
-        if ((f.kind === "polygon" && ctx.isPointInPath(path, sx, sy, "evenodd")) || ctx.isPointInStroke(path, sx, sy)) {
+        // isPointInPath takes canvas pixels (the path itself is scaled by the dpr transform).
+        const px = sx * dpr, py = sy * dpr;
+        if ((f.kind === "polygon" && ctx.isPointInPath(path, px, py, "evenodd")) || ctx.isPointInStroke(path, px, py)) {
           return f;
         }
       }

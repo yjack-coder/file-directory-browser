@@ -127,8 +127,8 @@ span.ft-col { cursor: default; }
 .preview-table th { background: #fafbfc; }
 
 /* ---------- geojson */
-.geo-view { position: relative; flex: 1; min-height: 360px; display: flex; flex-direction: column; }
-.geo-canvas { flex: 1; width: 100%; min-height: 320px; background: #eef2ea; border-radius: 8px; cursor: grab; touch-action: none; }
+.geo-view { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.geo-canvas { flex: 1; width: 100%; min-height: 200px; background: #eef2ea; border-radius: 8px; cursor: grab; touch-action: none; }
 .geo-canvas:active { cursor: grabbing; }
 .geo-legend { display: flex; flex-wrap: wrap; gap: 12px; padding: 6px 2px; font-size: 12px; color: var(--muted); }
 .geo-key { display: inline-flex; align-items: center; gap: 5px; }
