@@ -125,9 +125,15 @@ export class GeoJsonView {
       }
     }
     if (this.#hover) {
-      ctx.lineWidth = 3;
-      ctx.strokeStyle = "#111";
-      ctx.stroke(this.#path(this.#hover));
+      // A tinted fill plus a thin outline; a thick stroke turns a detailed shoreline into a blob.
+      const path = this.#path(this.#hover);
+      if (this.#hover.kind === "polygon") {
+        ctx.fillStyle = "rgba(36, 99, 235, 0.35)";
+        ctx.fill(path, "evenodd");
+      }
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = "#1747b8";
+      ctx.stroke(path);
     }
   }
 
