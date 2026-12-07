@@ -1,0 +1,9 @@
+GRWL_*_waterbodies.geojson
+
+Rivers and lakes from two GRWL tiles, exported from
+https://github.com/yjack-coder/inland-waterbody-classification
+
+Source data: GRWL water mask, Allen & Pavelsky (2018), CC BY 4.0.
+  label   = class in GRWL (river or lake)
+  p_lake  = probability of "lake" from the shape-based model (spatial cross-validation)
+  correct = whether the model's prediction matches the label

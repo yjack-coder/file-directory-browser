@@ -1,0 +1,10 @@
+Welcome to the sample home folder.
+
+This folder is the "home directory" that the file browser serves by default.
+Change it in appsettings.json (FileBrowser:HomeDirectory) or with the
+environment variable FileBrowser__HomeDirectory.
+
+Try:
+  - searching for  *.csv
+  - searching for  ext:png size>40kb
+  - opening a .geojson file in the Geo folder
